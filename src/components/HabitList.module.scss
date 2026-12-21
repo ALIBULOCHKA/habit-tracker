@@ -1,0 +1,18 @@
+.percent {
+  text-align: right;
+}
+
+td.empty {
+  color: var(--mute);
+  padding: 24px 14px;
+}
+
+.editName {
+  display: block;
+  max-width: 100%;
+  padding: 0;
+  text-align: left;
+  background: none;
+  border: none;
+  color: inherit;
+}

@@ -1,0 +1,12 @@
+.form {
+  min-width: 0;
+
+  input { transition: border-color 120ms ease; }
+
+  button:disabled { opacity: .7; }
+}
+
+.edit {
+  min-width: 0;
+  input { min-width: 0; }
+}
