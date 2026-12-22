@@ -6,7 +6,7 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "server": "json-server --watch db.json --routes routes.json --port 3001 --host 127.0.0.1",
+    "server": "json-server db.json --routes routes.json --port 3001 --host 127.0.0.1",
     "check": "tsc --noEmit"
   },
   "dependencies": {
