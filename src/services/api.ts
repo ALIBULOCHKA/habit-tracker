@@ -1,5 +1,5 @@
 import type { Habit } from '../state/types';
-const base = process.env.REACT_APP_API_URL || '/api';
+const base = '/api';
 const headers = { 'Content-Type': 'application/json' };
 
 async function request(path: string, init?: RequestInit): Promise<Response> {
